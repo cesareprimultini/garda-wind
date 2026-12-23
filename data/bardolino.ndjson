@@ -2580,3 +2580,4 @@
 {"ts":"2026-12-22T18:39Z","station":"bardolino","actual_wind_kn":0,"actual_gust_kn":0,"actual_dir":6.6,"actual_temp":7.8,"actual_time":null,"arome_wind_kn":0.9,"arome_gust_kn":1.2,"arome_dir":117,"dp_hpa":1.7,"regime":"ora"}
 {"ts":"2026-12-22T23:38Z","station":"bardolino","actual_wind_kn":0.5399568034557235,"actual_gust_kn":0.5399568034557235,"actual_dir":4.4,"actual_temp":5.6,"actual_time":null,"arome_wind_kn":2.5,"arome_gust_kn":5.1,"arome_dir":266,"dp_hpa":1.6,"regime":"ora"}
 {"ts":"2026-12-23T04:32Z","station":"bardolino","actual_wind_kn":0,"actual_gust_kn":0,"actual_dir":null,"actual_temp":null,"actual_time":null,"arome_wind_kn":1.2,"arome_gust_kn":4.3,"arome_dir":231,"dp_hpa":2,"regime":"ora"}
+{"ts":"2026-12-23T11:57Z","station":"bardolino","actual_wind_kn":0.1079913606911447,"actual_gust_kn":0.1079913606911447,"actual_dir":5.1,"actual_temp":8.4,"actual_time":null,"arome_wind_kn":2.5,"arome_gust_kn":5.8,"arome_dir":219,"dp_hpa":0.1,"regime":"variable"}
